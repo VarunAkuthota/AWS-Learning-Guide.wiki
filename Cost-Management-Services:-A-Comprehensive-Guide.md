@@ -20,7 +20,7 @@ AWS Cost and Usage Report provides the most detailed information about your AWS 
 - **Use Case:** Companies use the AWS Cost and Usage Report to gain detailed insights into their AWS expenses, support detailed cost allocation, perform advanced analysis, and integrate cost data with internal financial systems for comprehensive reporting.
 
 ## [AWS Cost Explorer](https://aws.amazon.com/aws-cost-management/aws-cost-explorer/)
-![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/9db8f86d-db91-488a-8efc-f2d370e58534)
+![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/2bf586e6-6526-4e36-9aa0-bdb5e4c4bc02)
 
 ### Description:
 AWS Cost Explorer is a tool that enables you to visualize, understand, and manage your AWS costs and usage over time. It provides intuitive graphs and charts to help you analyze your cost drivers and usage patterns, and identify areas for cost optimization.
@@ -30,7 +30,7 @@ AWS Cost Explorer is a tool that enables you to visualize, understand, and manag
 - **Use Case:** Businesses use AWS Cost Explorer to track spending trends, visualize costs, identify cost-saving opportunities, and make informed budgeting decisions. It is particularly useful for monthly expense tracking and forecasting.
 
 ## [Savings Plans](https://aws.amazon.com/savingsplans/)
-![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/70c758d9-9d5d-4f80-a26e-f4e57c068746)
+![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/ba0bb233-1d81-4a31-8019-910efe7b9ea9)
 
 ### Description:
 Savings Plans are flexible pricing models that offer significant savings on your AWS usage in exchange for a commitment to a consistent amount of usage (measured in USD per hour) for a 1- or 3-year term. Savings Plans apply to EC2, Fargate, and Lambda usage, providing savings up to 72% over On-Demand prices.
