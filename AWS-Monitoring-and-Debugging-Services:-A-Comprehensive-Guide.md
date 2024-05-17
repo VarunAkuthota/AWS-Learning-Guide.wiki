@@ -1,6 +1,6 @@
-# AWS Monitoring and Debugging Services
-
 ## [AWS X-Ray](https://aws.amazon.com/xray/)
+
+![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/fd9bd023-454f-40cf-a74d-0522f5b731fb)
 
 ### Description:
 AWS X-Ray is a service that helps developers analyze and debug production, distributed applications, such as those built using a microservices architecture. X-Ray provides an end-to-end view of requests as they travel through your application, and it visualizes the application's components and the relationships between them. It collects data about the requests your application serves and uses this data to generate a service map that enables you to identify performance bottlenecks, errors, and other issues.
