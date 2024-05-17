@@ -11,8 +11,7 @@ AWS Budgets allows you to set custom cost and usage budgets and receive alerts w
 - **Use Case:** Organizations use AWS Budgets to monitor and control their AWS spending, set alerts for cost overruns, and ensure they stay within their financial plans. It helps in managing expenses for different projects, departments, or teams effectively.
 
 ## [AWS Cost and Usage Report](https://aws.amazon.com/aws-cost-management/aws-cost-and-usage-report/)
-![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/be9abaa8-743a-4830-b138-273883580d5c)
-
+![image](https://github.com/VarunAkuthota/AWS-Learning-Guide/assets/31569364/13b6901f-4746-4364-babf-cf942f590681)
 ### Description:
 AWS Cost and Usage Report provides the most detailed information about your AWS costs and usage. It breaks down your AWS costs by service, linked account, usage type, and more, and delivers the report to an Amazon S3 bucket.
 
